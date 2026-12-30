@@ -1,30 +1,29 @@
-# Aaron Jefferson (he/they)
-Software/Platform Engineer • Data Analytics • IAM/Authorization
+# 0xCCmndhd
 
-Systems-focused engineer building secure, automation-first platforms and AI/ML tooling. I turn ambiguous requirements into documented, reproducible systems: Proxmox private cloud, containerized services, per‑app SSO (Authelia + Caddy), and acceptance‑check workflows.
+Systems-focused engineer building secure, automation-first platforms and practical LLM infrastructure. I turn ambiguous requirements into documented, reproducible systems.
 
-- Focus: policy-driven authorization (AWS Verified Permissions/Cedar, OPA/Rego), strong DevEx, and practical LLM stacks.
-- Certifications (in progress): Hugging Face — LLMs & Agents; Google Data Analytics Professional.
-- Location: Philadelphia, PA • Open to Software, Platform/IAM, or Data roles.
+- Focus: LLM inference on older GPUs (V100), quantization, private cloud / Proxmox, containerized services, per-app SSO (Authelia + Caddy), acceptance-check workflows.
+- Open to remote Software, Platform, or ML-infrastructure roles.
 
 ## 🚀 Featured Work
-| Infrastructure & IAM | Data & LLM |
-| --- | --- |
-| [dev-environment-automation](https://github.com/0xCcmndhd/dev-environment-automation) — Proxmox homelab + Docker stacks, per‑app SSO (Authelia), reverse proxy (Caddy), acceptance checks, and GPU AI profiles. | [data-analytics-portfolio](https://github.com/0xCcmndhd/data-analytics-portfolio) — Python/SQL analyses and dashboards; reproducible notebooks and lightweight ETL (WIP). |
-| iam-authorization-poc — AWS Verified Permissions (Cedar) RBAC/ABAC demo with PEP/PDP pattern; decision logs; OPA/Rego comparison (WIP). | [huggingface-agent-projects](https://github.com/0xCcmndhd/huggingface-agent-projects) — Practical LLM/Agent experiments across local backends (WIP). |
+
+### LLM inference & quantization
+- **[1CatRT-1214-hotiq-8xV100](https://github.com/0xCcmndhd/1CatRT-1214-hotiq-8xV100)** — 763B DeepSeek-V4.1-Flash-1214 on one 8×V100-32GB host: ~125 tok/s code, ~64 tok/s prose. Engine fork (1CatRT V1 + Volta sPLIt/uPLIft/AmPLIfy + hotiq-1214 overlay).
+- **[DeepSeek-V4.1-Flash-1214-hotiq-unbound](https://huggingface.co/0xCcmndhd/DeepSeek-V4.1-Flash-1214-hotiq-unbound)** — the Unbound build of the above (4.6k downloads). Mixed MXFP4/IQ2_XXS hot_iq format, 8×V100.
+- **[DeepSeek-V4.1-Flash-1214-PLI-V8-Unbound](https://huggingface.co/0xCcmndhd/DeepSeek-V4.1-Flash-1214-PLI-V8-Unbound)** — Unbound build of PLI Labs' V-8 (mixed MXFP4 + EXL3, 4×524K slots, DSpark 5, vLLM API): 15/15 paired probes, 19/20 GPQA, 10/10 facts, 450K needle PASS; 307 tok/s code, 7.2K tok/s prefill @113K.
+
+### Infrastructure
+- **[dev-environment-automation](https://github.com/0xCcmndhd/dev-environment-automation)** *(archived)* — Proxmox homelab + Docker stacks, per-app SSO (Authelia), reverse proxy (Caddy), acceptance checks, GPU AI profiles.
+- **[setup_zsh_script](https://github.com/0xCcmndhd/setup_zsh_script)** — Zsh/Oh My Zsh/Starship setup automation.
 
 ## 🧰 Core Stack
 - Languages: Python, SQL, Bash, JavaScript, C++
+- LLM / inference: vLLM / OneCat, GGUF, EXL3, CUDA (V100/SM70), Hugging Face Hub, quantization & evaluation
 - Cloud/DevOps: AWS, Docker/Compose, Proxmox, Linux, Git, CI/CD, Tailscale
-- Security/IAM: OIDC/OAuth2, JWT, Authelia SSO, Caddy reverse proxy, zero‑trust networking; Cedar/AVP + OPA/Rego (ramping)
-- Data/AI: Pandas, Jupyter, Tableau, ETL; Ollama, llama.cpp, Oobabooga; Open WebUI
-- Practices: IaC-ish templating, deny‑by‑default, acceptance checks, clear runbooks
-
-## 📌 Now
-- Architecting a private cloud with GPU‑accelerated AI services at Waterhouse Solutions (my company).
-- Finishing B.S. in Mathematics & Computer Science (part‑time senior) at Temple University.
-- Building an IAM authorization POC (AVP/Cedar + OPA) to demonstrate PDP/PEP patterns.
+- Security/IAM: OIDC/OAuth2, JWT, Authelia SSO, Caddy reverse proxy, zero-trust networking
+- Data: Pandas, Jupyter, Tableau, ETL
+- Practices: IaC-ish templating, deny-by-default, acceptance checks, clear runbooks
 
 ## 📫 Contact
-- LinkedIn: https://www.linkedin.com/in/aaronjefferson
-- Email: aJefferson1111@protonmail.ch
+- GitHub: [@0xCCmndhd](https://github.com/0xCCmndhd)
+- Hugging Face: [0xCcmndhd](https://huggingface.co/0xCcmndhd)
